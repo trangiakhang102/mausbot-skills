@@ -71,7 +71,7 @@ Có thì đưa: biến thể (737-800, 737 MAX 8); động cơ (LEAP-1C, SaM146)
 - Mỗi H2 bắt buộc có ít nhất 1 ảnh, trước đoạn văn nó minh họa. Không lấy cover làm ảnh trong bài.
 - Số ảnh: tin nóng 3-5; bản chuẩn 3–7; lịch sử/sân bay 5–13. Bài "sân bay ma" trong file 200 bài nhiều ảnh bất thường — không lấy làm chuẩn. Video: `[MEDIA=youtube]id[/MEDIA]`, chú thích `[I]…[/I]` khi cần. Bài `[Video]` đưa clip lên ngay sau đoạn mở.
 - Ảnh đầu sau đoạn mở, rồi xen ảnh–đoạn. Có H2 thì ảnh ngay dưới H2. Biểu đồ đơn hàng, sơ đồ đặt sát đoạn diễn giải.
-- Ảnh ngoài chưa tải: `[IMG]url[/IMG]`. Có thể chèn sơ đồ/bảng khi nguồn không có, nhưng không tự vẽ thông số mới.
+- Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 - Tránh ảnh gây sốc không cần thiết; mô tả hiện trường bằng số và việc đã quan sát, không mô tả thương tích chi tiết.
 
 ## 6. Theo kiểu tin
