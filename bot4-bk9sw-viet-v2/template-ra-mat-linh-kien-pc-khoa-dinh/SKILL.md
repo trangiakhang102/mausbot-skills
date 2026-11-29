@@ -68,7 +68,7 @@ Có thì đưa: TDP/PL1/PL2 và hệ quả tản nhiệt; đánh đổi (thêm c
 - Mỗi H2 bắt buộc có ít nhất 1 ảnh, trước đoạn văn nó minh họa. Không lấy cover làm ảnh trong bài.
 - Số ảnh: bản ngắn 2–3; bản đầy đủ 5–11; bài giải thích 7–10. Review trong file format (14–23 ảnh) không phải chuẩn tin ra mắt.
 - Ảnh đầu sau đoạn mở, rồi xen ảnh–đoạn; có H2 thì ảnh ngay dưới H2. Slide SKU hoặc biểu đồ đặt sát đoạn diễn giải. Có thể chồng 2 ảnh khi so kích thước/module. Chú thích ngắn khi cần ("Bên trong một CCD Zen 3.").
-- Ảnh ngoài chưa tải: `[IMG]url[/IMG]`. Video: `[MEDIA=youtube]id[/MEDIA]`. Có thể tạo sơ đồ/bảng so sánh khi nguồn không có.
+- Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 
 ## 6. Theo hãng
 Có bài mẫu:
