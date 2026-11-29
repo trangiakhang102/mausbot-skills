@@ -72,7 +72,7 @@ Có thì đưa: workaround, ghi rõ là tạm thời; lệnh, ID tính năng, đ
 - Mỗi H2 bắt buộc có ít nhất 1 ảnh, trước đoạn văn nó minh họa. Không lấy cover làm ảnh trong bài.
 - Số ảnh: tin ngắn/chính sách 3–5; mẹo 4–7 (mỗi bước then chốt một screenshot); tính năng 2–7, GIF khi cần khoe thao tác; ra mắt Surface 3–7; bài tổng hợp nhiều tính năng có thể nhiều ảnh — không lấy 19 ảnh làm chuẩn.
 - Ảnh đầu sau đoạn mở, rồi xen ảnh–đoạn. Có H2 thì ảnh ngay dưới H2. Screenshot bước cài đặt đặt sát câu hướng dẫn, trước hoặc ngay sau bước đó.
--  Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
+- Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 - Video: `[MEDIA=youtube]id[/MEDIA]`. Bài mẫu không dùng `[CODE]`; lệnh, ID ViveTool, đường dẫn Registry để dòng riêng, nguyên văn.
 - Không dùng lại ảnh cover trong thân bài.
 
