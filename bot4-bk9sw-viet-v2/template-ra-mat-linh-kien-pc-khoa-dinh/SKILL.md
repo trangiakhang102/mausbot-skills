@@ -34,7 +34,7 @@ Công thức hay gặp:
 - Một tính năng: `MSI ra mắt PSU có tính năng chống cháy card dùng kết nối 16-pin 12V-2x6`.
 - Tin foundry: câu khẳng định hoặc có chủ ngữ nguồn (`Reuters: …`, `Báo Trung Quốc khẳng định …`, `Tin buồn: TSMC thông báo tăng giá …`). Dấu `!` chỉ khi tin thật sự bất ngờ. Tít câu hỏi dành cho bài mở/phân tích, không dùng khi tin ra mắt đã chốt.
 - Động từ: "ra mắt", "chính thức ra mắt", "giới thiệu", "công bố". "Đội xanh"/"đội đỏ" dùng trong thân, hạn chế nhồi vào tít.
-- Dài khoảng 70–110 ký tự. Không phẩy treo, không tít mơ hồ.
+- Dài dưới 100 ký tự. Không phẩy treo, không tít mơ hồ.
 
 ## 2. Ảnh cover
 - Cover là thumbnail riêng. Tỉ lệ phổ biến ~1,62 (2048×1268) hoặc 16:9 (1920×1080, 1362×765); cũng gặp 3:2. Dưới 700KB, jpg/png/webp. Ảnh vuông hoặc 4:3 cắt về 16:9, 3:2 hoặc ~1,62.
