@@ -75,7 +75,7 @@ Có thì đưa: biến thể (Block 1, T-90M, F-35C); nơi thử/triển khai; �
 - Ảnh đầu sau đoạn mở, rồi xen ảnh–đoạn. Có H2 thì ảnh ngay dưới H2. Ảnh so sánh, cắt ngang, sơ đồ đặt sát đoạn diễn giải.
 - Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 - Tránh ảnh gây sốc không cần thiết; mô tả sức phá (nhiệt áp, nổ) bằng số và cơ chế, không mô tả thương tích chi tiết.
--  Có thể chèn sơ đồ/bảng khi nguồn không có, nhưng không tự vẽ thông số mới.
+- Có thể chèn sơ đồ/bảng khi nguồn không có, nhưng không tự vẽ thông số mới.
 
 ## 6. Theo kiểu tin
 - **Ra mắt/công bố khí tài, máy bay, tàu; chuyến bay đầu:** mở bằng sự việc và chủ thể (KAI/DAPA, TFL, KCNA). Định vị thế hệ (KF-21 "thế hệ 4.5"), vai trò, thông số đã công bố, đối tác/kế hoạch biên chế. Phân biệt "tiết lộ hình ảnh" với "đã hạ thủy/biên chế". Ví dụ: KF-21; Zerov-8; drone muỗi; tàu ngầm hạt nhân Triều Tiên; robot chó (`[Video]`, nêu rõ là demo).
