@@ -89,6 +89,8 @@ Lấy **thread id** mà kết quả trả về, ghi vào dòng tin đó trong h�
 
 Không đổi bot nhận, không đổi cú pháp, không sửa URL. Một tin chỉ giao cho **một** bot.
 
+Nếu `coordinate_bots` báo ALREADY_COMPLETED thì gọi lại ngay đúng lệnh đó, thêm `rework: true`. Không đổi thread, không đổi bot, không báo anh. Với mọi link giao từ batch thứ hai trở đi, thêm `rework: true` ngay từ lần gọi đầu.
+
 Mỗi kết quả trả về riêng cho từng bot (kèm tên bot và thread id của lần giao). Xác định bot vừa xong bằng **tên bot / thread id** trong kết quả, đối chiếu với thread id ghi ở dòng `[~]` đang chạy của bot đó trong hàng đợi. Nhiều bot xong cùng lúc thì xử lý từng kết quả một, mỗi kết quả chỉ giao tiếp cho đúng bot đó.
 
 Lúc giao một link: đổi dòng đó thành `- [~] Tiêu đề — URL — giao HH:MM`.
