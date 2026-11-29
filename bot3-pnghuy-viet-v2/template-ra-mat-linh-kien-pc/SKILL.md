@@ -85,7 +85,7 @@ Có thì đưa vào:
 - Số ảnh: bản ngắn 3–4 ảnh, bản đầy đủ 5–15, tổng hợp sự kiện 15–60 kèm `[galleria]`.
 - Ảnh đặt sau đoạn mở đầu tiên, rồi xen kẽ ảnh–đoạn; trong bản đầy đủ ảnh đặt ngay dưới H2, trước đoạn nói về nó.
 - Slide của hãng (bảng SKU, biểu đồ hiệu năng) đặt ngay trên đoạn diễn giải slide đó.
-- Ảnh lấy từ báo nước ngoài mà không tải lên được: `[IMG]url[/IMG]` rồi `[I]Ảnh: Wccftech.[/I]`.
+- Ảnh lấy từ báo nước ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}, kèm [I]Ảnh: <tên nguồn>.[/I]. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo cáo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi đúng nguồn. Ảnh thay thế phải đúng nội dung đoạn đó: đúng sản phẩm, đúng mẫu, đúng sự kiện; không dùng ảnh minh hoạ chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 - Video: `[MEDIA=youtube]id[/MEDIA]` sau đoạn mở.
 - Có thể tạo ảnh minh hoạ (sơ đồ, bảng so sánh) khi nguồn không có.
 
