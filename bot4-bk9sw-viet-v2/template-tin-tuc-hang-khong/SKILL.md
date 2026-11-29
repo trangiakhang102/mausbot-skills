@@ -108,7 +108,7 @@ Có thì đưa: biến thể (737-800, 737 MAX 8); động cơ (LEAP-1C, SaM146)
 - [ ] Mọi thông số, thương vong, giá, ngày, số hiệu chuyến đều có nguồn hoặc ghi "chưa rõ". Không suy nguyên nhân tai nạn. Tuyên bố một phía được gắn đúng bên. Không bịa, không suy diễn.
 - [ ] Giọng trung lập, tôn trọng nạn nhân. "Mình"/"anh em" chỉ khi có căn cứ (bài kể, kinh nghiệm bay, quyền hành khách). Không "các bạn".
 - [ ] Mã hiệu máy bay, hãng, cơ quan, sân bay viết đúng; không copy lỗi gõ mẫu.
-- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `[IMG]`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh/mã hiệu thông dụng. Số và tiền theo mục 7.
+- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `{{IMG:đường dẫn}}`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh/mã hiệu thông dụng. Số và tiền theo mục 7. Chỉ dùng {{IMG:đường dẫn}} cho ảnh; không tự viết [IMG] hay [ATTACH].
 - [ ] Dòng nguồn cuối bài: `Theo: [URL='link'][B]Tên nguồn[/B][/URL]` (nhiều nguồn cách nhau dấu phẩy). Bài mẫu có 12/30 dùng `Theo:`, một ít `Tham khảo:`, nhiều bài chỉ chèn link — skill vẫn bắt buộc `Theo:` cho đồng bộ các skill khác.
 
 ## 9. Đầu ra
