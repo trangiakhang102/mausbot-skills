@@ -124,7 +124,7 @@ Có thì đưa: tiền lệ ("Đây không phải là lần đầu tiên…"), v
 - [ ] Ngôn ngữ pháp lý đúng giai đoạn; lời buộc tội nặng trong ngoặc kép có người nói.
 - [ ] Giọng trung lập; "mình"/"anh em" có căn cứ; không "các bạn"; "tôi" chỉ trong trích dẫn.
 - [ ] Tiền một kiểu (`đô` hoặc `USD`, `tỷ` hoặc `tỉ`), phẩy thập phân; không lỗi gõ mẫu.
-- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `[IMG]`, `[CENTER]`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh thông dụng.
+- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `{{IMG:đường dẫn}}`, `[CENTER]`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh thông dụng. Chỉ dùng {{IMG:đường dẫn}} cho ảnh; không tự viết [IMG] hay [ATTACH].
 - [ ] Dòng nguồn cuối bài: `Theo: [URL='link'][B]Tên nguồn[/B][/URL]` (nhiều nguồn cách nhau dấu chấm phẩy). Bài mới trong mẫu chỉ để link tên báo; skill vẫn bắt buộc `Theo:` cho đồng bộ.
 
 ## 9. Đầu ra
