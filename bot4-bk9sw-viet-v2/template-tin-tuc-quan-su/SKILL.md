@@ -109,7 +109,7 @@ Có thì đưa: biến thể (Block 1, T-90M, F-35C); nơi thử/triển khai; �
 - [ ] Mọi thông số, tầm bắn, thương vong, giá, ngày đều có nguồn hoặc ghi "chưa rõ". Tuyên bố một phía được gắn đúng bên. Không bịa, không suy diễn.
 - [ ] Giọng trung lập; không cổ vũ bạo lực. "Mình"/"anh em" chỉ khi có căn cứ (bài kể, nhận định ngắn).
 - [ ] Tên mã, quân chủng, ký hiệu viết đúng; không copy lỗi gõ mẫu.
-- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `[IMG]`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh/mã hiệu thông dụng. Số và tiền theo mục 7.
+- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `{{IMG:đường dẫn}}`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh/mã hiệu thông dụng. Số và tiền theo mục 7. Chỉ dùng {{IMG:đường dẫn}} cho ảnh; không tự viết [IMG] hay [ATTACH]. 
 - [ ] Dòng nguồn cuối bài: `Theo: [URL='link'][B]Tên nguồn[/B][/URL]` (nhiều nguồn cách nhau dấu phẩy hoặc chấm phẩy). Bài mẫu thường ghi `Theo:`, đôi khi `Tham khảo:` hoặc chỉ chèn link — skill vẫn bắt buộc `Theo:` cho đồng bộ các skill khác.
 
 ## 9. Đầu ra
