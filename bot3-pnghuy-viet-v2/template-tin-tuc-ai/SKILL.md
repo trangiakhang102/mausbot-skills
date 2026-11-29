@@ -86,7 +86,7 @@ Có thì đưa vào:
 - Bản đủ 4–8 ảnh hoặc video; sự kiện nhiều hơn thì ảnh dư gom `[galleria]` cuối bài.
 - Ảnh đặt ngay dưới H2 hoặc sau đoạn mở, trước đoạn văn nó minh họa.
 - Ưu tiên: biểu đồ benchmark của hãng, screenshot tính năng, khung demo, schema kết nối.
-- Ảnh lấy từ báo nước ngoài mà chưa tải lên được: `[IMG]url[/IMG]` rồi `[I]Ảnh: Windows Latest.[/I]` (hoặc tên nguồn).
+- Ảnh lấy từ báo nước ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}, kèm [I]Ảnh: <tên nguồn>.[/I]. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo cáo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi đúng nguồn. Ảnh thay thế phải đúng nội dung đoạn đó: đúng sản phẩm, đúng mẫu, đúng sự kiện; không dùng ảnh minh hoạ chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 - Video hãng: `[MEDIA=youtube]id[/MEDIA]` hoặc `[video]id[/video]` sau đoạn mở. Ảnh landscape, dưới 700KB.
 - Có thể tạo ảnh minh họa (so sánh giá token, mốc ngừng hỗ trợ) khi nguồn không có hình. Không dựng screenshot giả.
 
