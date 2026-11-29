@@ -84,7 +84,7 @@ Có thì đưa: tiền lệ ("Đây không phải là lần đầu tiên…"), v
 - Ảnh đầu thường sau 2–4 đoạn. Có H2 thì ảnh ngay dưới H2. Ảnh chứng cứ (bảng so sánh đạo nhái, screenshot email, tweet) đặt sát đoạn nói về nó.
 - Chú thích khi ảnh là người hoặc nơi chốn: `[CENTER][I]Phó chủ tịch Huawei - Victor Zhang.[/I][/CENTER]` hoặc "(ảnh trên)" trong câu kế tiếp.
 - Bài liên quan: `[LIST][*][URL='link tinhte']Tên bài[/URL][/LIST]` sau đoạn mở hoặc giữa bài; hoặc link xen trong câu `[URL='…']vụ kiện liên quan đến…[/URL]`.
-- Ảnh ngoài chưa tải: `[IMG]url[/IMG]`. Video: `[MEDIA=youtube]id[/MEDIA]`. Không dùng lại ảnh cover trong thân bài.
+- Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 
 ## 6. Theo kiểu tin (mẫu 30 bài: kiện dân sự 11, cơ quan kiện/phạt/truy tố 6, cấm/cấm vận 8, tố cáo/bê bối 4, CEO 1)
 - **Kiện dân sự, kiện tập thể, sáng chế/bản quyền:** mở bằng ai kiện ai, vì sao, đòi bao nhiêu. Dùng "Đơn kiện cáo buộc…", "Các luật sư lập luận…", "nguyên đơn nhấn mạnh…". Kể nguồn cơn ("Chuyện là vào năm 2021…"). Bản dàn xếp nêu điều kiện nhận tiền, quỹ bồi thường, cam kết thay đổi. Ví dụ: Logitech, NZXT Flex, Canon, Riot–Imba, Nokia–Oppo, GlobalFoundries–TSMC.
