@@ -73,7 +73,7 @@ Có thì đưa: biến thể (Block 1, T-90M, F-35C); nơi thử/triển khai; �
 - Mỗi H2 bắt buộc có ít nhất 1 ảnh, trước đoạn văn nó minh họa. Không lấy cover làm ảnh trong bài.
 - Số ảnh: tin nóng 3-5 trong bài; bản chuẩn 3–8; chân dung/lịch sử 5–13. Video thử nghiệm, bắn, tai nạn, demo: `[MEDIA=youtube]id[/MEDIA]`, chú thích nghiêng `[I]…[/I]` khi cần.
 - Ảnh đầu sau đoạn mở, rồi xen ảnh–đoạn. Có H2 thì ảnh ngay dưới H2. Ảnh so sánh, cắt ngang, sơ đồ đặt sát đoạn diễn giải.
-- Ảnh ngoài chưa tải: `[IMG]url[/IMG]`. Có thể chèn sơ đồ/bảng khi nguồn không có, nhưng không tự vẽ thông số mới.
+- Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 - Tránh ảnh gây sốc không cần thiết; mô tả sức phá (nhiệt áp, nổ) bằng số và cơ chế, không mô tả thương tích chi tiết.
 
 ## 6. Theo kiểu tin
