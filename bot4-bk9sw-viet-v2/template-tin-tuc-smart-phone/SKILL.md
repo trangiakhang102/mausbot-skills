@@ -70,7 +70,7 @@ Có thì đưa: biến thể (Pro, Pro Fold, Ultra); thị trường bán; so iP
 - Mỗi H2 bắt buộc có ít nhất 1 ảnh, trước đoạn văn nó minh họa. Không lấy cover làm ảnh trong bài.
 - Số ảnh: tin nóng 3–5; bản chuẩn 4–7; khám phá/lịch sử/mổ máy 5–16. Video `[MEDIA=youtube]id[/MEDIA]` hoặc `[MEDIA=twitter]id[/MEDIA]`; bài teaser đưa media ngay sau đoạn mở.
 - Ảnh đầu sau đoạn mở, rồi xen ảnh–đoạn. Có H2 thì ảnh ngay dưới H2. Biểu đồ, ảnh so bo mạch đặt sát đoạn diễn giải. Chú thích `[I]…[/I]` khi cần.
-- Ảnh ngoài chưa tải: `[IMG]url[/IMG]`. Có thể chèn bảng so sánh, nhưng không tự bịa thông số.
+- Ảnh ngoài: tải về tinhte-uploads/<slug-bai>/ rồi dùng {{IMG:đường dẫn file}}. Không tải được thì tự tìm ảnh thay thế (trang hãng, trang báo khác có ảnh đúng sản phẩm hoặc sự kiện đó), tải về rồi dùng {{IMG:đường dẫn file}} và ghi nguồn. Ảnh thay thế phải đúng nội dung đoạn đó; không dùng ảnh chung chung, không tự tạo ảnh. Tuyệt đối không dùng [IMG]url[/IMG] hay hotlink.
 
 ## 6. Theo kiểu tin
 - **Ra mắt:** mở bằng việc đã xảy ra và định vị. Xperia 10 VIII vào thẳng "y như cũ", rồi thiết kế, `[LIST]` cấu hình khi thông số dày, số năm cập nhật, giá nếu có. Jolla: ra mắt + OS + giá đặt trước, rồi bối cảnh hãng. Qin F22 Pro: "vừa xuất hiện" trên cơ sở dữ liệu, dệt thông số, "chưa rõ giá". Phân biệt "đã ra mắt", "sẽ ra mắt vào tháng 4", "xuất hiện trên chứng nhận". HTC flagship/metaverse: giữ "chưa rõ".
