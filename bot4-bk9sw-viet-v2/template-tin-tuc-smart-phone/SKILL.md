@@ -126,7 +126,7 @@ Viết theo dữ liệu nguồn; không bịa thế mạnh.
 - [ ] Mọi thông số, giá, ngày, số doanh số đều có nguồn hoặc ghi "chưa rõ". Tin đồn/rò rỉ được gắn nhãn. Không bịa, không suy diễn, không viết như đã trên tay.
 - [ ] Giọng trung lập. "Mình"/"anh em" chỉ khi có căn cứ. Không "các bạn".
 - [ ] Tên máy, SoC, hãng viết đúng; không copy lỗi gõ mẫu.
-- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `[IMG]`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh thông dụng. Số/tiền theo mục 8.
+- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `{{IMG:đường dẫn}}`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh thông dụng. Số/tiền theo mục 8. Chỉ dùng {{IMG:đường dẫn}} cho ảnh; không tự viết [IMG] hay [ATTACH].
 - [ ] Dòng nguồn cuối bài: `Theo: [URL='link'][B]Tên nguồn[/B][/URL]` (nhiều nguồn cách nhau dấu phẩy hoặc chấm phẩy). Bài mẫu thường chỉ chèn link hoặc ghi `Theo:`/`Tham khảo:` — skill vẫn bắt buộc `Theo:` cho đồng bộ các skill khác.
 
 ## 10. Đầu ra
