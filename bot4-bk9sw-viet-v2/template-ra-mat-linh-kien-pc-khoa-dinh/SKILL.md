@@ -127,7 +127,7 @@ Chưa có bài mẫu ra mắt, viết chung, chỉ dùng điều hãng công b�
 - [ ] Đúng bản (ngắn / đầy đủ không H2 / giải thích có H2). H2 trơn, không rỗng, không "Kết".
 - [ ] Hiệu năng ghi rõ theo hãng hoặc nguồn thứ 3, kèm bài test; không benchmark tự chế. Giá đúng SKU hoặc chưa công bố; tin rò rỉ phải gắn nhãn.
 - [ ] Giọng khách quan với tin thông cáo; "mình" chỉ khi có căn cứ hoặc nhận định ngắn.
-- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `[IMG]`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh thông dụng. Số và đơn vị theo mục 9.
+- [ ] Chỉ BBCode XenForo (`[H2]`, `[B]`, `[I]`, `[LIST][*]`, `[URL='…']`, `[MEDIA]`, `{{IMG:đường dẫn}}`), không Markdown, không `[HEADING]`. 100% tiếng Việt, giữ thuật ngữ Anh thông dụng. Số và đơn vị theo mục 9. Chỉ dùng {{IMG:đường dẫn}} cho ảnh; không tự viết [IMG] hay [ATTACH].
 - [ ] Dòng nguồn cuối bài: `Theo: [URL='link'][B]Tên nguồn[/B][/URL]` (nhiều nguồn cách nhau dấu phẩy hoặc chấm phẩy). Bài mẫu thường chỉ ghi tên nguồn hoặc `Tham khảo:`, bài sự kiện đôi khi không có dòng nguồn — skill vẫn bắt buộc `Theo:` cho đồng bộ các skill khác.
 
 ## 11. Đầu ra
