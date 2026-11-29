@@ -30,4 +30,4 @@ Tin chạm hai dạng thì chọn theo nội dung chính của nguồn (cái đ�
 ## Kiểm cuối
 - Mọi thông số, giá, ngày đều có nguồn. Chỗ thiếu ghi "chưa công bố". Không có giá quy đổi hay ước tính.
 - Không chép lỗi chính tả từ nguồn không chính thức. Không lấy bài một dòng làm nguồn chính.
-- Nếu đã viết: đã tạo đúng một bài ở forum 767 và đã gửi @mauscheck. Nếu không có template khớp: đã dừng, báo anh, chưa tạo bài.
+- Nếu đã viết: đã tạo đúng một bài ở forum 767 và đã gửi @mauscheck.
